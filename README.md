@@ -29,7 +29,7 @@ Ce dépôt contient seulement les versions publiées (installateurs). Le code so
 - **Regroupement des pages en documents** : un document par fichier, par dossier, par nombre de pages, selon le nom des fichiers, séparés par une page blanche ou par une page à code-barres (le document prend alors le texte du code-barres comme nom).
 - **OCR Tesseract** en 7 langues (français, anglais, espagnol, italien, arabe, russe, ukrainien) : des PDF cherchables.
 - **Sorties** : PDF (PDF/A-1b, 2b, 3b ou PDF ordinaire), TIFF multipage, ou une image par page (TIFF, JPEG, PNG).
-- **Réduction des grandes images** (plans, affiches) par la grandeur physique ou par les ppp, pour des documents plus légers.
+- **Réduction des grandes images** (plans, affiches) par la grandeur physique, en pourcentage ou par les ppp, pour des documents plus légers.
 - **Protection des PDF** par mot de passe, chiffrement AES-256 et permissions.
 - **Signature numérique** avec un certificat du magasin Windows. Si la signature ne peut pas être apposée, le travail tombe en erreur : un PDF qui doit être signé n'est jamais livré sans signature.
 - **Signature seulement** : des PDF existants sont signés tels quels, sans conversion ni OCR.
@@ -41,7 +41,7 @@ Ce dépôt contient seulement les versions publiées (installateurs). Le code so
 
 ### Installation
 
-1. Téléchargez `CriCriDocumentBuilder-Setup-1.1.0.0.exe` depuis la [dernière version](https://github.com/christianclavet/CriCri-Document-Builder/releases/latest), dans la section « Assets ».
+1. Téléchargez `CriCriDocumentBuilder-Setup-1.1.1.0.exe` depuis la [dernière version](https://github.com/christianclavet/CriCri-Document-Builder/releases/latest), dans la section « Assets ».
 2. Lancez-le (les droits d'administrateur sont demandés) et acceptez la licence.
 3. Choisissez le type d'installation :
    - **Poste de travail** : pour essayer le programme ou l'utiliser sur votre ordinateur. Le moteur tourne seulement quand la console est ouverte. C'est le bon choix pour une évaluation.
@@ -73,7 +73,7 @@ This repository only contains published releases (installers). The source code i
 - **Grouping pages into documents**: one document per file, per folder, per page count, by file name, split by a blank page or by a barcode page (the document is then named after the barcode text).
 - **Tesseract OCR** in 7 languages (French, English, Spanish, Italian, Arabic, Russian, Ukrainian): searchable PDFs.
 - **Output**: PDF (PDF/A-1b, 2b, 3b or standard PDF), multi-page TIFF, or one image per page (TIFF, JPEG, PNG).
-- **Reduction of large images** (plans, posters) by physical size or by dpi, for lighter documents.
+- **Reduction of large images** (plans, posters) by physical size, by percentage or by dpi, for lighter documents.
 - **PDF protection** with a password, AES-256 encryption and permissions.
 - **Digital signature** with a certificate from the Windows store. If the signature cannot be applied, the job fails: a PDF that must be signed is never delivered unsigned.
 - **Sign only**: existing PDFs are signed as they are, without conversion or OCR.
@@ -85,7 +85,7 @@ This repository only contains published releases (installers). The source code i
 
 ### Installation
 
-1. Download `CriCriDocumentBuilder-Setup-1.1.0.0.exe` from the [latest release](https://github.com/christianclavet/CriCri-Document-Builder/releases/latest), under "Assets".
+1. Download `CriCriDocumentBuilder-Setup-1.1.1.0.exe` from the [latest release](https://github.com/christianclavet/CriCri-Document-Builder/releases/latest), under "Assets".
 2. Run it (administrator rights are requested) and accept the license.
 3. Choose the installation type:
    - **Workstation**: to try the program or use it on your own computer. The engine only runs while the console is open. This is the right choice for an evaluation.
@@ -117,7 +117,7 @@ Este repositorio solo contiene las versiones publicadas (instaladores). El códi
 - **Agrupación de páginas en documentos**: un documento por archivo, por carpeta, por número de páginas, según el nombre de los archivos, separados por una página en blanco o por una página con código de barras (el documento toma entonces el texto del código como nombre).
 - **OCR Tesseract** en 7 idiomas (francés, inglés, español, italiano, árabe, ruso, ucraniano): PDF con texto buscable.
 - **Salidas**: PDF (PDF/A-1b, 2b, 3b o PDF estándar), TIFF multipágina, o una imagen por página (TIFF, JPEG, PNG).
-- **Reducción de las imágenes grandes** (planos, carteles) por el tamaño físico o por los ppp, para documentos más ligeros.
+- **Reducción de las imágenes grandes** (planos, carteles) por el tamaño físico, en porcentaje o por los ppp, para documentos más ligeros.
 - **Protección de los PDF** con contraseña, cifrado AES-256 y permisos.
 - **Firma digital** con un certificado del almacén de Windows. Si la firma no puede aplicarse, el trabajo falla: un PDF que debe firmarse nunca se entrega sin firma.
 - **Solo firma**: los PDF existentes se firman tal cual, sin conversión ni OCR.
@@ -129,7 +129,7 @@ Este repositorio solo contiene las versiones publicadas (instaladores). El códi
 
 ### Instalación
 
-1. Descargue `CriCriDocumentBuilder-Setup-1.1.0.0.exe` desde la [última versión](https://github.com/christianclavet/CriCri-Document-Builder/releases/latest), en la sección «Assets».
+1. Descargue `CriCriDocumentBuilder-Setup-1.1.1.0.exe` desde la [última versión](https://github.com/christianclavet/CriCri-Document-Builder/releases/latest), en la sección «Assets».
 2. Ejecútelo (se solicitan derechos de administrador) y acepte la licencia.
 3. Elija el tipo de instalación:
    - **Puesto de trabajo**: para probar el programa o usarlo en su equipo. El motor solo funciona mientras la consola está abierta. Es la opción adecuada para una evaluación.
