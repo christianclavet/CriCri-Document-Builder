@@ -37,11 +37,12 @@ Ce dépôt contient seulement les versions publiées (installateurs). Le code so
 - **Export et import des tâches** d'une installation à l'autre (les mots de passe ne sont jamais exportés).
 - **Service Windows** fait pour tourner des mois sans surveillance : chaque travail et l'OCR s'exécutent dans des processus isolés, et un plantage ne fait jamais tomber le service.
 - **Moniteur** multi-postes en lecture seule : mémoire, processeur, travaux en cours et lots en erreur de plusieurs serveurs, sur le réseau local ou un VPN, avec des échanges chiffrés.
+- **Aide illustrée** dans le programme (bouton « Aide » ou F1), avec un guide pas à pas pour créer ses tâches.
 - **Interface en 8 langues** : français, English, español, italiano, taqbaylit, العربية, русский, українська.
 
 ### Installation
 
-1. Téléchargez `CriCriDocumentBuilder-Setup-1.1.1.0.exe` depuis la [dernière version](https://github.com/christianclavet/CriCri-Document-Builder/releases/latest), dans la section « Assets ».
+1. Téléchargez `CriCriDocumentBuilder-Setup-1.1.2.0.exe` depuis la [dernière version](https://github.com/christianclavet/CriCri-Document-Builder/releases/latest), dans la section « Assets ».
 2. Lancez-le (les droits d'administrateur sont demandés) et acceptez la licence.
 3. Choisissez le type d'installation :
    - **Poste de travail** : pour essayer le programme ou l'utiliser sur votre ordinateur. Le moteur tourne seulement quand la console est ouverte. C'est le bon choix pour une évaluation.
@@ -81,11 +82,12 @@ This repository only contains published releases (installers). The source code i
 - **Export and import of job types** from one installation to another (passwords are never exported).
 - **Windows service** built to run for months unattended: each job and the OCR run in isolated processes, and a crash never brings the service down.
 - **Read-only multi-host Monitor**: memory, CPU, running jobs and failed batches of several servers, over the local network or a VPN, with encrypted exchanges.
+- **Illustrated help** inside the program ("Help" button or F1), with a step-by-step guide to creating tasks.
 - **Interface in 8 languages**: français, English, español, italiano, taqbaylit, العربية, русский, українська.
 
 ### Installation
 
-1. Download `CriCriDocumentBuilder-Setup-1.1.1.0.exe` from the [latest release](https://github.com/christianclavet/CriCri-Document-Builder/releases/latest), under "Assets".
+1. Download `CriCriDocumentBuilder-Setup-1.1.2.0.exe` from the [latest release](https://github.com/christianclavet/CriCri-Document-Builder/releases/latest), under "Assets".
 2. Run it (administrator rights are requested) and accept the license.
 3. Choose the installation type:
    - **Workstation**: to try the program or use it on your own computer. The engine only runs while the console is open. This is the right choice for an evaluation.
@@ -125,11 +127,12 @@ Este repositorio solo contiene las versiones publicadas (instaladores). El códi
 - **Exportación e importación de tareas** de una instalación a otra (las contraseñas nunca se exportan).
 - **Servicio de Windows** pensado para funcionar meses sin supervisión: cada trabajo y el OCR se ejecutan en procesos aislados, y un fallo nunca detiene el servicio.
 - **Monitor** multipuesto de solo lectura: memoria, procesador, trabajos en curso y lotes con error de varios servidores, en la red local o por VPN, con intercambios cifrados.
+- **Ayuda ilustrada** en el programa (botón «Ayuda» o F1), con una guía paso a paso para crear tareas.
 - **Interfaz en 8 idiomas**: français, English, español, italiano, taqbaylit, العربية, русский, українська.
 
 ### Instalación
 
-1. Descargue `CriCriDocumentBuilder-Setup-1.1.1.0.exe` desde la [última versión](https://github.com/christianclavet/CriCri-Document-Builder/releases/latest), en la sección «Assets».
+1. Descargue `CriCriDocumentBuilder-Setup-1.1.2.0.exe` desde la [última versión](https://github.com/christianclavet/CriCri-Document-Builder/releases/latest), en la sección «Assets».
 2. Ejecútelo (se solicitan derechos de administrador) y acepte la licencia.
 3. Elija el tipo de instalación:
    - **Puesto de trabajo**: para probar el programa o usarlo en su equipo. El motor solo funciona mientras la consola está abierta. Es la opción adecuada para una evaluación.
